@@ -19,7 +19,7 @@
   <body>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: September 20, 2026</p>
+    <p class="updated">Last updated: November 29, 2026</p>
 
     <p>BabyGram ("we", "our", or "us") is a baby activity tracking app for parents and caregivers. This Privacy Policy explains what data we collect, how we use it, and your rights.</p>
 
@@ -51,9 +51,19 @@
           <td>Firebase Firestore (Google)</td>
         </tr>
         <tr>
-          <td>Activity logs (feeding, sleep, diapers, weight, medicine, temperature, notes)</td>
+          <td>Activity logs (feeding, solid foods and any food reactions or allergens you record, pumping, sleep, diapers, weight and length, medicine, vaccines, temperature, tummy time, baths, milestones, notes)</td>
           <td>Core app functionality</td>
           <td>Firebase Firestore (Google)</td>
+        </tr>
+        <tr>
+          <td>Photos <strong>(optional)</strong>: your baby's profile photo and milestone photos</td>
+          <td>Show the photo in the app and share it with co-caretakers you invite. Each uploaded photo is checked automatically for unsafe content.</td>
+          <td>Firebase Storage (Google); Google Cloud Vision (safety check)</td>
+        </tr>
+        <tr>
+          <td>Voice <strong>(optional)</strong>: microphone audio when you use voice logging</td>
+          <td>Turn what you say into a log entry. We do not receive or store the audio. Your phone's speech recognition (Apple on iPhone, Google on Android) handles it, and depending on your device and settings that may happen on the device or on Apple's or Google's servers. The resulting text is turned into a log on your device.</td>
+          <td>Your phone's speech recognition (Apple / Google)</td>
         </tr>
         <tr>
           <td>Subscription status</td>
@@ -78,7 +88,7 @@
       </tbody>
     </table>
 
-    <p>We do not collect location data, payment card details, photos, contacts, or browsing history.</p>
+    <p>We do not collect location data, payment card details, contacts, or browsing history. Photos and voice are only used if you choose to add a photo or use voice logging.</p>
 
     <h2>2. How We Use Your Data</h2>
     <ul>
@@ -99,6 +109,9 @@
       <li><strong>Firebase Crashlytics (Google)</strong> — optional, opt-in crash diagnostics on Android and iOS. Disabled unless you turn it on in the app. See section 8. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
       <li><strong>Google Play Billing</strong> — payment processing. Payment card details are handled entirely by Google and never seen by us. <a 
   href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice" target="_blank">Google Payments Privacy Notice</a></li>
+      <li><strong>Apple</strong> — Sign in with Apple, and App Store billing for iPhone subscriptions (card details are handled entirely by Apple and never seen by us). Apple also provides the speech recognition on iPhone.</li>
+      <li><strong>Google Cloud Vision</strong> — checks uploaded baby and milestone photos for unsafe content.</li>
+      <li><strong>Firebase App Check</strong> — confirms requests come from the genuine BabyGram app, using Google Play Integrity on Android and Apple App Attest on iPhone.</li>
     </ul>
 
     <h2>4. Data Sharing</h2>
@@ -114,13 +127,19 @@
    accounts are created and managed by adults. We do not knowingly collect personal information directly from children.</p>
 
     <h2>6. Data Retention</h2>
-    <p>Your data is retained for as long as your account is active. If you delete your account, all associated data — including baby profiles and activity logs — is permanently and immediately deleted from our servers.</p>
+    <p>Your data is retained for as long as your account is active. When you delete your account, your sign-in, your profile, your device notification tokens and your subscription status record are deleted from our servers shortly after you confirm. What happens to each baby depends on your role:</p>
+    <ul>
+      <li><strong>You own the baby and another parent is on it</strong> — ownership passes to that parent, and the baby's logs and photos stay with them, including entries you added.</li>
+      <li><strong>You own the baby and no other parent is on it</strong> — the baby, all its logs, invitations and photos are permanently deleted. Caregivers and viewers lose access.</li>
+      <li><strong>You are not the owner</strong> — you are removed from the baby. Entries you logged stay with that baby for its remaining members.</li>
+    </ul>
+    <p>Deleting your account does not cancel a paid subscription. Cancel it in Google Play or the App Store. Purchase records held by Apple, Google and RevenueCat follow their own policies. Optional crash diagnostics held by Google are kept under Firebase Crashlytics' own schedule (see section 8).</p>
 
     <h2>7. Your Rights</h2>
     <ul>
-      <li><strong>Access & export</strong> — you can export all your activity data as a CSV file from the Settings screen in the app.</li>
+      <li><strong>Access & export</strong> — you can export all your activity data as a CSV or JSON file from the Settings screen in the app.</li>
       <li><strong>Correction</strong> — you can edit your display name and baby profile details at any time within the app.</li>
-      <li><strong>Deletion</strong> — you can delete your account and all data instantly from the app (Profile → Delete Account), or by <a href="delete-account.html">submitting a deletion request</a>.</li>
+      <li><strong>Deletion</strong> — you can delete your account from the app (Profile → Delete Account) or by <a href="delete-account.html">submitting a deletion request</a>. Section 6 explains what is deleted.</li>
     </ul>
 
     <h2>8. Optional Crash Diagnostics (Firebase Crashlytics)</h2>
