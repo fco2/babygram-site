@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8345L9R5C5.com.chuka.babygram"],
+        "components": [
+          { "/": "/i/*", "comment": "Invite links" }
+        ]
+      }
+    ]
+  }
+}
